@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-tiktok-shop-products": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tiktok-shop-products"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
