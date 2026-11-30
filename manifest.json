@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-tiktok-shop-products",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for TikTok Shop Products: TikTok Shop US products by keyword or category with price and units sold.",
   "author": {
     "name": "Mamba Labs"
