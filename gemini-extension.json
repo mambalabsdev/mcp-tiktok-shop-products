@@ -1,0 +1,25 @@
+{
+  "name": "mcp-tiktok-shop-products",
+  "version": "1.0.1",
+  "description": "MCP server for TikTok Shop Products: TikTok Shop US products by keyword or category with price and units sold.",
+  "mcpServers": {
+    "mcp-tiktok-shop-products": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tiktok-shop-products"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
