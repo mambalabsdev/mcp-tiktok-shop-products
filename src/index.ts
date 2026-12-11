@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search TikTok Shop products",
     description:
-      "Search TikTok Shop US by keyword or read category pages. Returns one row per product with ID, title, link, price, original price, discount, rating, reviews, units sold, and shop, sorted by units sold by default. A search returns up to 30 products from the first page TikTok Shop shows, often fewer.",
+      "Search TikTok Shop US by keyword or read category pages. Returns one row per product with ID, title, link, price, original price, discount, rating, reviews, units sold, estimated gross sales (est_gross_sales, price times units sold), and shop, sorted by units sold by default. A search returns up to 30 products from the first page TikTok Shop shows, often fewer.",
     annotations: {
       title: "Search TikTok Shop products",
       readOnlyHint: true,
